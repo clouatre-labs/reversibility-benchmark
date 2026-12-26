@@ -1,38 +1,19 @@
 ---
 name: Bug
-about: Script defect, schema mismatch, or reproducibility failure
-title: "[BUG] "
+about: Something is broken or behaves unexpectedly
 labels: bug
-assignees: ""
 ---
 
-## Summary
-<!-- 1-2 sentences: what is broken? -->
+## Problem
+<!-- What happens, what should happen instead, and who it affects. Quote the exact error. -->
 
-## Steps to Reproduce
-
-1.
-2.
-3.
-
-## Expected Behavior
-
-## Actual Behavior
-<!-- Include error messages or unexpected output. -->
-
-```
-<paste output here>
-```
-
-## Environment
-
-- Python version:
-- Script: `scripts/`
-- Command used:
+## Reproduce
+<!-- Smallest command or steps, with version and OS when they matter. Redact secrets, tokens, client data and PII. -->
 
 ## Acceptance Criteria
+<!-- One checkable outcome per item, specific to this issue. Include the regression test. -->
 
-- [ ] Bug is reproducible with provided steps
-- [ ] Fix implemented and verified
-- [ ] DATA_DICTIONARY.md updated if schema was wrong
-- [ ] Commit GPG-signed and DCO signed-off
+- [ ]
+
+## Constraints
+<!-- What must stay identical (APIs, output, consumers), and what is not in scope. -->
