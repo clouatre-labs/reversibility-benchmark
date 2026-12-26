@@ -87,3 +87,7 @@ The `-S` flag GPG-signs the commit (required by branch protection). The `--signo
 ## License
 
 By contributing, you agree your contributions are licensed under [Apache-2.0](LICENSE).
+
+## Issue and PR templates
+
+GitHub fills in the template when you open an issue or pull request in the browser. From the command line, run `gh repo view --json issueTemplates,pullRequestTemplates` first, because `--body` and `--body-file` apply no template. The PR template is inherited from [clouatre-labs/.github](https://github.com/clouatre-labs/.github); issue templates are local because this repo adds its own.

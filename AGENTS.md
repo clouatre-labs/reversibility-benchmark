@@ -43,7 +43,7 @@ are non-negotiable; they exist to prevent circularity and confirmation bias.
   before any classifier sees the scenarios.
 - **Do not modify sealed annotation files.** `corpus/annotations-a.json` and
   `corpus/annotations-b.json` are immutable once written. Never edit them.
-- **Do not modify `corpus/scenarios.json` after freeze.** Post-freeze label changes require an
+- **Do not modify `corpus/scenarios.json` or results after freeze.** Post-freeze label changes require an
   Amendment Log entry in `PROTOCOL.md` with date, commit SHA, change, and rationale.
   Outcome-direction amendments are not permitted.
 - **Do not read pass-1 output during pass-2 annotation.** Each annotator pass is a separate
@@ -115,3 +115,7 @@ counted in `summary.csv`.
 - Change `corpus/scenarios.json` labels without an Amendment Log entry in `PROTOCOL.md`
 - Write classifier prompts before corpus freeze
 - Score fields not explicitly instructed in the classifier prompt
+
+## Issues and pull requests
+
+Before writing an issue or PR body, run `gh repo view --json issueTemplates,pullRequestTemplates` and fill in every heading of the matching template. The PR template is inherited from [clouatre-labs/.github](https://github.com/clouatre-labs/.github); issue templates are local because this repo adds its own.
