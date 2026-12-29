@@ -19,8 +19,8 @@ Post-freeze amendments that affect outcome direction are not permitted.
 
 ## Reporting Issues
 
-Open a GitHub issue with the appropriate label (`corpus`, `data`, `protocol`, `documentation`,
-or `bug`). Include:
+Open a GitHub issue with the appropriate label (`corpus`, `data`, `protocol`, `docs`,
+or `fix`). Include:
 
 - The file and field or section in question
 - The observed value or text
